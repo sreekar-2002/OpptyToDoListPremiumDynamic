@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Todo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app" id="app">
+
+  <!-- LEFT IMAGE -->
+  <div class="left">
+    <div class="overlayText">
+      <h1>Plan Your Day,<br>Achieve More.</h1>
+      <p>Stay organized. Stay productive.</p>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right">
+    <div class="header">
+      <h2>My Tasks</h2>
+      <button onclick="openModal()">+ Add Task</button>
+    </div>
+
+    <div id="taskContainer"></div>
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <span class="close" onclick="closeModal()">×</span>
+    <h3>Add New Task</h3>
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <label>Task Name</label>
+    <input type="text" id="task" placeholder="Enter task name">
+
+    <div class="actions">
+      <button class="add" onclick="addTask()">Add Task</button>
+      <button onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
